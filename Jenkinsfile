@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                sh 'mkdir -p build && javac -d build hello.java HelloTest.java'
+                sh 'mkdir -p build && javac -d build Hello.java HelloTest.java'
             }
         }
 
